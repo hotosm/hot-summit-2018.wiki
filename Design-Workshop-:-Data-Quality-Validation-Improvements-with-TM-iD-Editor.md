@@ -31,5 +31,7 @@
 * Add QA warnings to the TM. For example, Osmose warnings? https://github.com/hotosm/osm-tasking-manager2/issues/910 
 * Don’t let new people validate — I’ve seen brand newbies validating bad work
 
+## Poll Voting
 
+![](https://github.com/mataharimhairi/images/blob/master/TM-DesignWorkshop.png)
 
