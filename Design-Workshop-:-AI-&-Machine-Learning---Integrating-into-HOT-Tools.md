@@ -1,6 +1,6 @@
 ## Ideas generated
 
-#### Guidance
+### Feature extraction
 
 ### Automatic tagging
 
@@ -16,10 +16,13 @@
 
 ### Users
 
-### Feature extraction
+### Guidance
+
 
 
 ## Poll voting
 
+
+![](https://github.com/mataharimhairi/images/blob/master/ML-DesignWorkshop.png)
 
 
